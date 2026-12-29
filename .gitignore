@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+baremetal_firmware.elf
+baremetal_firmware.bin
+eklenti_motoru
+komut_sirala
